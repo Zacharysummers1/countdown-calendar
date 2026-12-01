@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Countdown Calendar</title>
+<style>
+body{font-family:Arial;background:#f5f3ff;padding:30px}
+main{max-width:430px;margin:auto;background:white;padding:25px;border-radius:12px;text-align:center}
+input,button{width:100%;padding:12px;margin:10px 0;box-sizing:border-box}
+button{background:#7c3aed;color:white;border:0;cursor:pointer}
+#result{font-size:25px;font-weight:bold;color:#6d28d9}
+</style>
+</head>
+<body>
+<main>
+<h1>Countdown Calendar</h1>
+<input id="event" placeholder="Event name">
+<input id="date" type="date">
+<button id="start">Start Countdown</button>
+<h3 id="eventName"></h3>
+<p id="result">Choose an event date.</p>
+</main>
+<script>
+const eventInput=document.getElementById("event");
+const dateInput=document.getElementById("date");
+const eventName=document.getElementById("eventName");
+const result=document.getElementById("result");
+let timer=null;
+
+function update(){
+const target=new Date(dateInput.value+"T00:00:00");
+const today=new Date();
+today.setHours(0,0,0,0);
+const days=Math.ceil((target-today)/86400000);
+if(days>0)result.textContent=days+" days remaining";
+else if(days===0)result.textContent="The event is today!";
+else result.textContent="This event has already passed.";
+}
+document.getElementById("start").onclick=()=>{
+if(!eventInput.value.trim()||!dateInput.value){
+result.textContent="Enter an event name and date.";
+return;
+}
+if(!Number.isFinite(new Date(dateInput.value).getTime())){
+result.textContent="Choose a valid date.";
+return;
+}
+eventName.textContent=eventInput.value.trim();
+clearInterval(timer);
+update();
+timer=setInterval(update,60000);
+};
+</script>
+</main>
+</body>
+</html>
