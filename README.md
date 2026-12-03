@@ -10,3 +10,5 @@ A simple tool for counting down to important dates.
 
 ## Purpose
 To help users remember important occasions.
+## Usage
+Add an important event date and check how many days are remaining.
