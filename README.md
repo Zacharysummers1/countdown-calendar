@@ -12,3 +12,5 @@ A simple tool for counting down to important dates.
 To help users remember important occasions.
 ## Usage
 Add an important event date and check how many days are remaining.
+## Example
+Create a countdown for an upcoming birthday.
