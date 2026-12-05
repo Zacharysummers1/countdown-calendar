@@ -14,3 +14,5 @@ To help users remember important occasions.
 Add an important event date and check how many days are remaining.
 ## Example
 Create a countdown for an upcoming birthday.
+## Project Goals
+Help users keep track of upcoming events.
