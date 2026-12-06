@@ -16,3 +16,6 @@ Add an important event date and check how many days are remaining.
 Create a countdown for an upcoming birthday.
 ## Project Goals
 Help users keep track of upcoming events.
+## Key Benefits
+- Clear event reminders
+- Easy date tracking
