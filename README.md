@@ -19,3 +19,5 @@ Help users keep track of upcoming events.
 ## Key Benefits
 - Clear event reminders
 - Easy date tracking
+## Future Improvements
+- Add customizable event reminders.
