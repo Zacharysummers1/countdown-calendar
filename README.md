@@ -21,3 +21,5 @@ Help users keep track of upcoming events.
 - Easy date tracking
 ## Future Improvements
 - Add customizable event reminders.
+## Usage Tips
+Check event dates when creating countdowns.
