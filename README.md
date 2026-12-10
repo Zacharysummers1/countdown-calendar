@@ -23,3 +23,5 @@ Help users keep track of upcoming events.
 - Add customizable event reminders.
 ## Usage Tips
 Check event dates when creating countdowns.
+## Testing Checklist
+- [ ] Verify countdown results for upcoming dates.
